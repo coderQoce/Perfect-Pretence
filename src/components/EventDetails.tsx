@@ -1,3 +1,4 @@
+
 import React from "react";
 
 const EventDetails: React.FC = () => {
@@ -9,6 +10,9 @@ const EventDetails: React.FC = () => {
 
 
             <div className="relative z-10 w-[80%]">
+                  <div className="inline-flex items-center gap-2 bg-[#FFF8E1] text-[#FFA500] px-4 py-2 rounded-full text-sm font-semibold mb-6">
+            Event Details
+          </div>
                 <h2 className="text-5xl md:text-7xl font-serif font-bold text-black mb-6 tracking-tight">
                     Event <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#FFD700] to-[#FFA500]">Details</span>
                 </h2>

@@ -52,7 +52,7 @@ const HeroSection: React.FC = () => {
           <div className="mt-6 md:mt-8 flex flex-col md:flex-row gap-3 md:gap-4">
 
             <button className="bg-[#FFA500] hover:bg-[#FFB84D] text-black px-8 md:px-10 py-3 rounded-full font-medium text-base md:text-lg shadow-md transition">
-              Get Ticket
+             <a href="#tickets">Get Ticket</a>
             </button>
 
             <a

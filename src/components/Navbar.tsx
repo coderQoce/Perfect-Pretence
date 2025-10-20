@@ -46,7 +46,7 @@ const Navbar: React.FC = () => {
 
 
         <button className="hidden md:block bg-[#FFA500] hover:bg-[#FFB84D] text-white font-semibold px-5 py-2 rounded-full transition">
-          Buy Tickets
+         <a href="#tickets"> Buy Tickets</a>
         </button>
 
 
