@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { CheckCircle, Camera, Video, Instagram, Calendar, Star, Award, Users, Copy, Check, Heart, UserCheck } from "lucide-react";
+import { CheckCircle, Camera, Video,Calendar, Users, Copy, Check, Heart, UserCheck } from "lucide-react";
 
 const Audition: React.FC = () => {
     const [copiedHashtag, setCopiedHashtag] = useState<string | null>(null);

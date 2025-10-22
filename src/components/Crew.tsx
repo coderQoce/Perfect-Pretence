@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { Play, Pause, Volume2, VolumeX, Users, Video, Star, Heart, } from "lucide-react";
+import { Play, Pause, Volume2, VolumeX, Video, Star, Heart, } from "lucide-react";
 
 const Crew: React.FC = () => {
     const [playingVideo, setPlayingVideo] = useState<number | null>(null);
