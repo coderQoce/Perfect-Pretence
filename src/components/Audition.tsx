@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { CheckCircle, Camera, Video, Instagram, Calendar, Star, Award, Users, Copy, Check } from "lucide-react";
+import { CheckCircle, Camera, Video, Instagram, Calendar, Star, Award, Users, Copy, Check, Heart, UserCheck } from "lucide-react";
 
 const Audition: React.FC = () => {
     const [copiedHashtag, setCopiedHashtag] = useState<string | null>(null);
@@ -20,16 +20,15 @@ const Audition: React.FC = () => {
 
             <div className="text-center mb-20 max-w-4xl mx-auto">
                 <div className="inline-flex items-center gap-2 bg-[#FFF8E1] text-[#FFA500] px-4 py-2 rounded-full text-sm font-semibold mb-6">
-                    <Star className="w-4 h-4" />
-                    CALLING ALL TALENTS
+                    <Heart className="w-4 h-4" />
+                    PERFECT PRETEND AUDITION
                 </div>
                 <h1 className="text-4xl md:text-6xl font-bold mb-6 text-gray-800 leading-tight">
-                    The Perfect Pretend <span className="text-[#FFA500]">Auditions</span>
+                    Become Our <span className="text-[#FFA500]">Perfect Bride</span> or <span className="text-[#FFA500]">Groom</span>
                 </h1>
                 <p className="text-gray-600 text-xl leading-relaxed max-w-3xl mx-auto">
                     Think you've got the vibe to be our <span className="font-bold text-gray-800">Perfect Bride or Groom?</span>
-                    This is your moment to shine. Join <span className="text-[#FFA500] font-semibold">Sheeda Event Services</span>
-                    and become the face of <span className="italic text-gray-700">The Perfect Pretend</span>  happening this December!
+                    This is your moment! Become the Face of <span className="text-[#FFA500] font-semibold">The Perfect Pretend 2025!</span>
                 </p>
             </div>
 
@@ -37,12 +36,9 @@ const Audition: React.FC = () => {
             <div className="max-w-6xl mx-auto mb-24">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gray-800 relative inline-block">
-                        Audition Requirements
+                        How to Enter
                         <div className="absolute -bottom-2 left-1/2 transform -translate-x-1/2 w-20 h-1 bg-[#FFA500] rounded-full"></div>
                     </h2>
-                    <p className="text-gray-600 text-lg max-w-2xl mx-auto">
-                        Follow these simple steps to showcase your talent
-                    </p>
                 </div>
 
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -52,16 +48,16 @@ const Audition: React.FC = () => {
                             <div className="bg-[#FFF8E1] rounded-2xl p-4 mb-6 group-hover:bg-[#FFA500] group-hover:scale-110 transition-all duration-300">
                                 <Video className="text-[#FFA500] group-hover:text-white" size={32} />
                             </div>
-                            <h3 className="text-2xl font-bold mb-4 text-gray-800">Video Submission</h3>
+                            <h3 className="text-2xl font-bold mb-4 text-gray-800">🎥 Video Submission</h3>
                             <p className="text-gray-600 mb-6 text-lg">
-                                Record a <span className="font-bold text-[#FFA500]">60-seconds video</span> introducing yourself and saying:
+                                Record a <span className="font-bold text-[#FFA500]">full-view 60-second video</span> introducing yourself:
                             </p>
                             <ul className="space-y-4 text-left w-full max-w-sm">
                                 {[
-                                    "Your Name",
-                                    "Your Height",
-                                    "Your City",
-                                    "Why you're the Perfect Fit",
+                                    "• Name",
+                                    "• Height",
+                                    "• City",
+                                    "• Why you're the Perfect Fit",
                                 ].map((item, i) => (
                                     <li key={i} className="flex items-center space-x-4 group/item hover:translate-x-2 transition-transform duration-300">
                                         <div className="bg-[#FFF8E1] rounded-full p-1 group-hover/item:bg-[#FFA500] transition-colors">
@@ -74,18 +70,32 @@ const Audition: React.FC = () => {
                         </div>
                     </div>
 
+
                     <div className="group relative bg-white rounded-3xl shadow-lg hover:shadow-2xl transition-all duration-500 p-8 border border-gray-100">
                         <div className="flex flex-col items-center text-center">
                             <div className="bg-[#FFF8E1] rounded-2xl p-4 mb-6 group-hover:bg-[#FFA500] group-hover:scale-110 transition-all duration-300">
                                 <Camera className="text-[#FFA500] group-hover:text-white" size={32} />
                             </div>
-                            <h3 className="text-2xl font-bold mb-4 text-gray-800">How to Participate</h3>
-                            <p className="text-gray-600 mb-4 text-lg">
-                                Post your video on <span className="font-bold text-gray-800">Instagram</span> or <span className="font-bold text-gray-800">TikTok</span>
-                            </p>
-                            <p className="text-gray-600 mb-6">Tag <span className="text-[#FFA500] font-semibold">@sheedaevents</span> and use:</p>
+                            <h3 className="text-2xl font-bold mb-4 text-gray-800">📲 Post on Instagram or TikTok</h3>
 
-                            <div className="space-y-3 mb-8 w-full max-w-xs">
+                            <div className="space-y-4 w-full max-w-sm mb-6">
+                                <div className="flex items-center gap-3 p-3 bg-[#FFF8E1] rounded-xl hover:bg-[#FFA500] hover:text-white transition-all duration-300 group/step">
+                                    <div className="bg-white text-[#FFA500] rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold group-hover/step:bg-[#FF8C00] group-hover/step:text-white">1</div>
+                                    <span className="font-medium">Follow @sheedaevents</span>
+                                </div>
+
+                                <div className="flex items-center gap-3 p-3 bg-[#FFF8E1] rounded-xl hover:bg-[#FFA500] hover:text-white transition-all duration-300 group/step">
+                                    <div className="bg-white text-[#FFA500] rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold group-hover/step:bg-[#FF8C00] group-hover/step:text-white">2</div>
+                                    <span className="font-medium">Tag @sheedaevents in your post</span>
+                                </div>
+
+                                <div className="flex items-center gap-3 p-3 bg-[#FFF8E1] rounded-xl hover:bg-[#FFA500] hover:text-white transition-all duration-300 group/step">
+                                    <div className="bg-white text-[#FFA500] rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold group-hover/step:bg-[#FF8C00] group-hover/step:text-white">3</div>
+                                    <span className="font-medium">Use the official hashtags:</span>
+                                </div>
+                            </div>
+
+                            <div className="space-y-3 w-full max-w-xs">
                                 {hashtags.map((hashtag, index) => (
                                     <div
                                         key={index}
@@ -106,8 +116,21 @@ const Audition: React.FC = () => {
                         </div>
                     </div>
                 </div>
-            </div>
 
+
+                <div className="mt-12 bg-gradient-to-r from-[#FFF8E1] to-[#FFE4B2] rounded-3xl p-8 text-center">
+                    <div className="flex items-center justify-center gap-3 mb-4">
+                        <UserCheck className="text-[#FFA500]" size={28} />
+                        <h3 className="text-2xl font-bold text-gray-800">Selection Criteria</h3>
+                    </div>
+                    <p className="text-gray-700 text-lg mb-4">
+                        Selection will be based on <span className="font-semibold text-[#FFA500]">creativity, engagement, and overall fit</span> with The Perfect Pretend theme.
+                    </p>
+                    <p className="text-gray-600 text-sm italic">
+                        Terms and conditions apply.
+                    </p>
+                </div>
+            </div>
 
             <div className="bg-gradient-to-br from-[#FFF8E1] to-[#FFE4B2] py-20 text-center">
                 <div className="max-w-4xl mx-auto px-6">
@@ -116,11 +139,11 @@ const Audition: React.FC = () => {
                     </div>
 
                     <h3 className="text-2xl md:text-3xl font-bold mb-6 text-gray-800">
-                        Event Details
+                        Become the Face of The Perfect Pretend 2025!
                     </h3>
 
                     <p className="text-gray-700 text-lg mb-8 leading-relaxed max-w-2xl mx-auto">
-                        Become the face of <span className="text-[#FFA500] font-semibold">The Perfect Pretend</span> happening
+                        The selected couple will be featured in <span className="text-[#FFA500] font-semibold">The Perfect Pretend</span> happening
                         <span className="font-bold text-gray-800"> Dec 26th</span> at
                         <span className="font-bold text-gray-800"> Highpoint Event Centre, Ikeja</span>.
                     </p>

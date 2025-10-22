@@ -7,6 +7,7 @@ import Audition from "./components/Audition";
 import Tickets from "./components/Tickets";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
+import Crew from "./components/Crew";
 
 const App: React.FC = () => {
   return (
@@ -16,6 +17,7 @@ const App: React.FC = () => {
       <EventDetails />
       <Collaborators />
       <Audition />
+      <Crew />
       <Tickets />
       <Contact />
       <Footer />
